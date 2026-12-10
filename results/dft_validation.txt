@@ -1,0 +1,4 @@
+random         max|DFT - FFT| = 1.57e-12  PASS
+impulse        max|DFT - FFT| = 2.88e-15  PASS
+tone 1000 Hz   max|DFT - FFT| = 3.76e-12  PASS
+tone peak bin k=32 -> f = k*fs/N = 1000.0 Hz (expected 1000.0)
